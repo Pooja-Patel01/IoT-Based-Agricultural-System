@@ -1,10 +1,6 @@
 
 # IoT-Based Agricultural System
-
-A reconstructed GitHub project based on the team's original project presentation and available project photographs. The project demonstrates an Arduino UNO-based agricultural monitoring and irrigation system using sensors and actuators.
-
-> **Important:** The original presentation documents the project concept and component descriptions, but does not include the original firmware, wiring diagram, pin map, calibration values, or cloud dashboard. The code and pin assignments in this repository are a fresh, editable reconstruction—not recovered original files. Hardware validation is pending.
-
+> **Note:** This repository contains a reconstructed version of the project based on the available presentation and photographs. The original source code and wiring details were unavailable. Hardware testing and validation are pending.
 ## Project Overview
 
 The Arduino UNO acts as the main controller. The soil-moisture sensor provides soil readings, and the water pump can be controlled according to a configurable moisture threshold.
