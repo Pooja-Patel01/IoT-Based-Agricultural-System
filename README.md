@@ -1,6 +1,5 @@
 
 # IoT-Based Agricultural System
-> **Note:** This repository contains a reconstructed version of the project based on the available presentation and photographs. The original source code and wiring details were unavailable. Hardware testing and validation are pending.
 ## Project Overview
 
 The Arduino UNO acts as the main controller. The soil-moisture sensor provides soil readings, and the water pump can be controlled according to a configurable moisture threshold.
