@@ -86,10 +86,10 @@ IoT-Based-Agricultural-System/
 
 The presentation lists the team as:
 
-- Banshita Rai (Leader)
-- Pragya Singh
+- Banshita Rai
 - Pooja Patel
 - Khushbu Patel
+- Pragya Singh
 
 ## My Individual Contribution – Pooja Patel
 
@@ -119,10 +119,46 @@ Implementation details not present in the original presentation are explicitly m
 ## Project Gallery
 
 ### Hardware Wiring Setup
-![Wiring Setup](Images/1.jpg)
+
+[![Wiring Setup](1.jpg)](1.jpg)
 
 ### Agricultural Rover
-![Rover Setup](Images/2.jpg)
+
+[![Rover Setup](2.jpg)](2.jpg)
 
 ### Rover Prototype
-![Project Prototype](Images/3.jpg)
+
+[![Project Prototype](3.jpg)](3.jpg)
+
+## Tinkercad Simulation
+
+A simulation prototype of the IoT-Based Agricultural System was developed using Tinkercad and Arduino UNO.
+
+### Simulation Features
+- Soil moisture simulation using a potentiometer.
+- Automatic motor control based on a moisture threshold.
+- Distance measurement using HC-SR04.
+- Obstacle detection demonstration.
+- LED and buzzer alerts.
+- Servo motor position control.
+- Real-time readings through the Serial Monitor.
+
+### Simulation Screenshots
+
+**Circuit Diagram**
+
+![Tinkercad Circuit](Images/tinkercad_circuit.png)
+
+**Serial Monitor Output**
+
+![Serial Monitor](Images/serial_monitor.png)
+
+### Simulation Code
+
+The Arduino simulation code is available in [`tinkercad_prototype.ino`](tinkercad_prototype.ino).
+
+### Simulation Documentation
+
+See [`TINKERCAD_PROTOTYPE.md`](TINKERCAD_PROTOTYPE.md) for component details, pin mapping, working principle, testing, and limitations.
+
+**Note:** The Tinkercad prototype uses a potentiometer to simulate soil moisture and a DC motor to demonstrate the pump output. It does not yet implement the complete original hardware system.
